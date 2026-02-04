@@ -6,7 +6,7 @@ public class UserInput
 {
     static double StringToDouble(string str)
     {
-        if (!double.TryParse(str, NumberStyles.Any, CultureInfo.InvariantCulture, out double n))
+        if (!double.TryParse(str, out double n)) 
         {
             throw new Exception("Failed to parse");
         }
