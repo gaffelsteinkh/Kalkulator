@@ -12,7 +12,7 @@ public static class Calculator
     {
         if (b == 0)
         {
-            throw new DivideByZeroException("Bork");
+            throw new DivideByZeroException("Cant divide by zero!");
         }
         else
         {
