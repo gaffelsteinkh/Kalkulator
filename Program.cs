@@ -5,22 +5,24 @@
     static void Main(string[] args)
     {
         Console.WriteLine("Welcome to this basic Calculator!");
-
+        double sum = 0;
         while (true)
         {
-            
-            
             Thread.Sleep(1500);
-
-            Console.WriteLine("Choose operator: [ +, -, /, *, Exit]");
+            Console.WriteLine("Choose operator: [ +, -, /, *, Clear, Exit]");
             string? OP = Console.ReadLine();
 
             if (OP?.ToLower() == "exit")
                 {
                     return;
                 }
-
-            string[] validOP = {"+", "-", "*", "/"};
+            if (OP?.ToLower() == "clear")
+            {
+                sum = 0;
+                Console.WriteLine("Sum has been cleared");
+                continue;
+            }
+            string[] validOP = {"+", "-", "*", "/", "clear", "Clear"};
             if (!validOP.Contains(OP))
                 {
                     Console.WriteLine("Operator ERROR");
@@ -43,7 +45,8 @@
                 _ => throw new InvalidOperationException("Unknown operation ERROR")
             };
             Console.WriteLine($"{parsedNum1} {OP} {parsedNum2} = {result}");
-
+            sum += result;
+            Console.WriteLine($"The total sum is: {sum}");
 
         }
     }
