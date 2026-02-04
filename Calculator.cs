@@ -2,9 +2,6 @@
 
 public static class Calculator
 {
-
-
-
     public static double AddNumbers(double a, double b) => a + b;
   
     public static double SubNumbers(double a, double b) => a - b;

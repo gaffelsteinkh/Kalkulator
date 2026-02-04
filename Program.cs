@@ -1,4 +1,4 @@
-﻿public static class Program
+﻿public class Program
 {
 
 
@@ -16,24 +16,28 @@
             {
                 return;
             }
+        Console.WriteLine("Input first number:");
+        double parsedNum1 = ParseHelper.StringToDouble(Console.ReadLine());
         
-        
+        Console.WriteLine("Input the second number:");
+        double parsedNum2 = ParseHelper.StringToDouble(Console.ReadLine());
+
         
         if (OP == "+")
         {
-            Console.WriteLine(Calculator.AddNumbers(UserInput.UserInput1(), UserInput.UserInput2()));
+            Console.WriteLine(Calculator.AddNumbers(parsedNum1, parsedNum2));
         }
         if (OP == "-")
         {
-            Console.WriteLine(Calculator.SubNumbers(UserInput.UserInput1(), UserInput.UserInput2()));
+            Console.WriteLine(Calculator.SubNumbers(parsedNum1, parsedNum2));
         }
         if (OP == "/")
         {
-            Console.WriteLine(Calculator.DivNumbers(UserInput.UserInput1(), UserInput.UserInput2()));
+            Console.WriteLine(Calculator.DivNumbers(parsedNum1, parsedNum2));
         }
         if (OP == "*")
         {
-            Console.WriteLine(Calculator.MultiNumbers(UserInput.UserInput1(), UserInput.UserInput2()));
+            Console.WriteLine(Calculator.MultiNumbers(parsedNum1, parsedNum2));
         }
             
         }
