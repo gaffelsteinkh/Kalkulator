@@ -19,7 +19,7 @@
             if (OP?.ToLower() == "clear")
             {
                 sum = 0;
-                Console.WriteLine("Sum has been cleared");
+                Console.WriteLine("Sum has been cleared\n");
                 continue;
             }
             string[] validOP = {"+", "-", "*", "/", "clear", "Clear"};

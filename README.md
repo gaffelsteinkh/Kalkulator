@@ -1,0 +1,1 @@
+![ALT text](Flowchart_Kalkulator.png)
